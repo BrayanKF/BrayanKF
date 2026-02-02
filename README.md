@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Olá 👋
+Sou o Kaell Brayan, e estou iniciando na área de programação.😄
 <!--
 **BrayanKF/BrayanKF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
